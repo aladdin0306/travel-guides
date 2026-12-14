@@ -118,6 +118,14 @@ const PHOTOS = {
   "ski-board-ridge": [
     "Aled · CC BY-SA 4.0",
     "Young_snowboarder_on_the_slope_of_a_ski_resort,_with_a_panoramic_view_of_the_mountains,_at_sunset.jpg"
+  ],
+  "ski-sx-guangwu": [
+    "Zanhe · CC BY-SA 4.0",
+    "广武长城月亮门3.jpg"
+  ],
+  "ski-sx-pagoda": [
+    "Charlie fong · CC BY-SA 4.0",
+    "Pagoda_of_Fogong_Temple_at_Dust.jpg"
   ]
 };
 
@@ -132,7 +140,7 @@ window.SEED_TRIPS = [
     "title": "滑个雪吧",
     "defaultTheme": "snow",
     "kicker": "蓝调雪国 · 上海出发 3–4 天周末冲板",
-    "rangeLabel": "周四/五出发 · 3–4 天 · 36 座雪场",
+    "rangeLabel": "周四/五出发 · 3–4 天 · 39 座雪场",
     "heroPhoto": photo("ski-hero-twilight"),
     "rankingNote": "全国综合排名融合 2025–26 滑呗全国 TOP20、ChinaSnowWatch 实测落差/雪道库、Trip.Best 2026 及国家级滑雪旅游度假地认定。",
     "skiBenchmarks": [
@@ -256,7 +264,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "长春世茂莲花山滑雪场",
-            "rank": 23,
+            "rank": 24,
             "rankBadge": "全国综合推荐 · 奥运基地",
             "dropM": 260,
             "trails": 11,
@@ -276,7 +284,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "长春天定山滑雪场",
-            "rank": 25,
+            "rank": 26,
             "rankBadge": "全国综合推荐 · 新手友好",
             "dropM": 120,
             "trails": 18,
@@ -296,7 +304,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "净月潭滑雪场",
-            "rank": 30,
+            "rank": 32,
             "rankBadge": "林海越野标杆",
             "dropM": 88,
             "trails": 5,
@@ -316,7 +324,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "长春万达茂室内滑雪场",
-            "rank": 28,
+            "rank": 30,
             "rankBadge": "全国室内落差 #1（85m）",
             "dropM": 85,
             "trails": 4,
@@ -649,8 +657,8 @@ window.SEED_TRIPS = [
           },
           {
             "name": "长白山华美胜地（原鲁能胜地）",
-            "rank": 17,
-            "rankBadge": "全国 #17 · 新手友好 TOP 6",
+            "rank": 18,
+            "rankBadge": "全国 #18 · 新手友好 TOP 6",
             "dropM": 120,
             "trails": 15,
             "hours": 3.5,
@@ -669,7 +677,7 @@ window.SEED_TRIPS = [
           },
           {
           "name": "长白山和平滑雪场",
-          "rank": 37,
+          "rank": 40,
             "rankBadge": "北坡主峰观景老场",
             "dropM": 140,
             "trails": 5,
@@ -689,7 +697,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "长白山红松王滑雪场",
-            "rank": 34,
+            "rank": 37,
             "rankBadge": "北坡山门性价比林间场",
             "dropM": 90,
             "trails": 3,
@@ -1140,7 +1148,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "多乐美地滑雪场",
-            "rank": 24,
+            "rank": 25,
             "rankBadge": "意式宽道性价比之选",
             "dropM": 360,
             "trails": 12,
@@ -1160,7 +1168,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "翠云山银河滑雪场",
-            "rank": 26,
+            "rank": 27,
             "rankBadge": "星座主题亲子新手场",
             "dropM": 320,
             "trails": 12,
@@ -1180,7 +1188,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "阿那亚·拾雪川滑雪场",
-            "rank": 27,
+            "rank": 29,
             "rankBadge": "美学精品小众场",
             "dropM": 280,
             "trails": 10,
@@ -1200,7 +1208,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "长城岭滑雪场",
-            "rank": 31,
+            "rank": 33,
             "rankBadge": "高原训练硬核老场",
             "dropM": 380,
             "trails": 8,
@@ -1611,8 +1619,8 @@ window.SEED_TRIPS = [
           },
           {
             "name": "赛里木湖国际滑雪度假区",
-            "rank": 18,
-            "rankBadge": "全国 #18 · 绝景蓝冰湖山",
+            "rank": 19,
+            "rankBadge": "全国 #19 · 绝景蓝冰湖山",
             "dropM": 710,
             "trails": 15,
             "hours": 9.5,
@@ -1631,8 +1639,8 @@ window.SEED_TRIPS = [
           },
           {
             "name": "那拉提国际滑雪场 & 哈茵赛度假区",
-            "rank": 19,
-            "rankBadge": "全国 #19 · 天山云杉粉雪",
+            "rank": 20,
+            "rankBadge": "全国 #20 · 天山云杉粉雪",
             "dropM": 600,
             "trails": 14,
             "hours": 9,
@@ -1651,8 +1659,8 @@ window.SEED_TRIPS = [
           },
           {
             "name": "青格里狼山国际滑雪场",
-            "rank": 20,
-            "rankBadge": "全国 #20 · 落差前十(645m)",
+            "rank": 21,
+            "rankBadge": "全国 #21 · 落差前十(645m)",
             "dropM": 645,
             "trails": 13,
             "hours": 10,
@@ -1671,7 +1679,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "乌鲁木齐白云国际滑雪场",
-            "rank": 22,
+            "rank": 23,
             "rankBadge": "全国新手友好 TOP 7",
             "dropM": 205,
             "trails": 8,
@@ -1691,7 +1699,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "天山天池国际滑雪场",
-            "rank": 29,
+            "rank": 31,
             "rankBadge": "冬运赛场 · 博格达雪景",
             "dropM": 220,
             "trails": 7,
@@ -2042,7 +2050,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "通化县康养谷滑雪场",
-            "rank": 35,
+            "rank": 38,
             "rankBadge": "通化亲民初级场",
             "dropM": 70,
             "trails": 4,
@@ -2062,7 +2070,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "通化青龙山滑雪场",
-            "rank": 36,
+            "rank": 39,
             "rankBadge": "市区近郊练习场",
             "dropM": 65,
             "trails": 3,
@@ -2302,6 +2310,313 @@ window.SEED_TRIPS = [
         ]
       },
       {
+        "id": "guangwu",
+        "label": "山西 · 广武",
+        "photo": photo("ski-sx-guangwu"),
+        "topRankBadge": "#16",
+        "resortCount": "3 座雪场",
+        "fastest": "门到板 3.5h",
+        "departHint": "周五早直飞朔州",
+        "heroTagline": "明长城脚下 310m 落差 + 山西唯一 2km 高级道夜滑，浦东直飞朔州 15m 上板",
+        "hubBrief": "吉祥 HO2171 浦东直飞朔州滋润机场（周一三五日，2h55m），落地乘免费接驳车 15m 直达广武！每日备选飞大同/太原转集大原高铁至山阴南/朔州东免费接驳",
+        "hubFlow": [
+          "上海浦东 / 虹桥",
+          "直飞 2h55m",
+          "朔州滋润 / 大同",
+          "免费接驳 15m / 高铁 25m",
+          "长城脚下开板"
+        ],
+        "pickBullets": [
+          {
+            "badge": "全国 #16 · 山西#1",
+            "name": "广武国际滑雪场",
+            "why": "310m 落差 16 道 · 8人高速吊厢 + 2km 望月高级道夜滑"
+          },
+          {
+            "badge": "全国 #28 · 山西#2",
+            "name": "大同万龙白登山",
+            "why": "18 道 125m 落差 · 距大同机场 25m + 灯光夜滑"
+          },
+          {
+            "badge": "全国 #35 · 太原近郊",
+            "name": "李宁乌金山滑雪场",
+            "why": "太原武宿机场 30m 直达 · 14 道 168m 落差"
+          }
+        ],
+        "resorts": [
+          {
+            "name": "山西广武国际滑雪场",
+            "rank": 16,
+            "rankBadge": "全国 #16 · 山西 #1 · 国家级",
+            "dropM": 310,
+            "trails": 16,
+            "hours": 3.5,
+            "weekendFit": true,
+            "hasNight": true,
+            "tag": "朔州山阴 · 16条竞赛级雪道 · 落差310m · 8人高速脱挂吊厢 · 山西唯一国家级滑雪度假地",
+            "nightSki": "山西唯一高级道夜滑（2km望月道+8人吊厢）",
+            "leg1Short": "浦东直飞朔州 SZH · 2h55m（或每日直飞大同/太原）",
+            "leg2Short": "滋润机场免费接驳 15m（或高铁至山阴南/朔州东免费大巴）",
+            "airRail": "上海浦东 PVG 直飞朔州滋润机场 SZH（吉祥 HO2171，周一/三/五/日 07:30–10:25，约 2h55m）；每日另可选虹桥/浦东直飞大同 DAT（2h50m）或太原 TYN（2h30m）",
+            "transfer": "朔州滋润机场距雪场仅 10km，每日 4 班免费接驳巴士 15 分钟直达（须提前 1 天在线预约）；飞太原/大同则乘集大原高铁抵山阴南或朔州东站（太原南→山阴南 1h16m–1h31m、大同南→山阴南 25m）乘雪场免费大巴直达",
+            "doorToSlope": "约 3.5h（直飞朔州）",
+            "bestDepart": "周五早班 HO2171 浦东直飞（请1休3），11 点穿板开滑连刷 2km 高级道夜场",
+            "lat": 39.2347,
+            "lng": 112.8099
+          },
+          {
+            "name": "大同万龙白登山国际滑雪场",
+            "rank": 28,
+            "rankBadge": "山西 #2 · 灯光夜滑",
+            "dropM": 125,
+            "trails": 18,
+            "hours": 3.6,
+            "weekendFit": true,
+            "hasNight": true,
+            "tag": "大同平城 · 18条雪道 · 落差125m · 千万级灯光夜场 · 距云冈机场仅25分钟",
+            "nightSki": "千万级灯光夜场",
+            "leg1Short": "虹桥/浦东每日直飞大同 DAT · 2h50m",
+            "leg2Short": "云冈机场打车 25 分钟直达雪场",
+            "airRail": "上海虹桥 HO1055 / 浦东 MU6543 每日直飞大同云冈国际机场 DAT（约 2h50m）",
+            "transfer": "出机场打车约 25 分钟（¥35）直达白登山森林公园；转战广武可从大同南站乘高铁 25 分钟至山阴南站或直接包车约 70 分钟",
+            "doorToSlope": "约 3.6h",
+            "bestDepart": "周四晚飞大同热身滑夜场，周五上午南下广武连刷",
+            "lat": 40.1325,
+            "lng": 113.3855
+          },
+          {
+            "name": "晋中李宁乌金山国际滑雪场",
+            "rank": 35,
+            "rankBadge": "太原近郊 · 14条道",
+            "dropM": 168,
+            "trails": 14,
+            "hours": 3.5,
+            "weekendFit": true,
+            "hasNight": true,
+            "tag": "太原/晋中交界 · 14条雪道 · 落差168m · 距太原武宿机场仅30分钟",
+            "nightSki": "有夜场",
+            "leg1Short": "虹桥/浦东高频直飞太原 TYN · 2h30m",
+            "leg2Short": "武宿机场打车 30 分钟直达雪场",
+            "airRail": "上海虹桥/浦东每日 10+ 班直飞太原武宿机场 TYN（约 2h30m）",
+            "transfer": "距太原武宿机场约 25 公里、打车 30 分钟直达，适合飞太原返程前顺路热身或半日加滑",
+            "doorToSlope": "约 3.5h",
+            "bestDepart": "飞太原进出搭配广武时的城郊机动备选场",
+            "lat": 37.8935,
+            "lng": 112.7852
+          }
+        ],
+        "start": "2027-01-15",
+        "end": "2027-01-17",
+        "budget": {
+          "currency": "CNY",
+          "extras": [
+            {
+              "label": "上海往返朔州/大同直飞（早鸟含税，可开口买去朔州回大同）",
+              "amount": 1250
+            },
+            {
+              "label": "机场/高铁接驳与广武明长城、应县木塔拼车",
+              "amount": 160
+            },
+            {
+              "label": "雪具租赁/护具与小额杂费",
+              "amount": 120
+            }
+          ]
+        },
+        "days": [
+          {
+            "id": "gw-d1",
+            "date": "2027-01-15",
+            "city": "朔州 · 广武",
+            "title": "周五早班直飞朔州 15m 进雪场，下午全山刷道 + 2km 望月高级道夜滑",
+            "items": [
+              {
+                "id": "gw-d1-fly",
+                "time": "07:30–10:55",
+                "kind": "transport",
+                "name": "吉祥航空 HO2171 浦东直飞朔州滋润机场 SZH + 免费接驳 15m 抵广武",
+                "address": "朔州滋润机场",
+                "lat": 39.2995,
+                "lng": 112.7235,
+                "reservation": "required",
+                "reservationNote": "HO2171 周一/三/五/日执飞，须提前 1 天在雪场官方渠道预约免费机场接驳巴士；若想周四晚下班走，可改飞大同云冈 DAT 或太原 TYN 次日一早高铁到山阴南站。",
+                "bookingUrl": "https://flights.ctrip.com/online/list/oneway-sha-szh",
+                "cost": {
+                  "amount": 0,
+                  "note": "已计入往返机票。"
+                },
+                "note": "全国少有的「机场离雪场 10 公里」神仙动线——十点二十五落地滋润机场，十一点前已经在雪具大厅穿好雪鞋！"
+              },
+              {
+                "id": "gw-d1-stay",
+                "time": "11:15",
+                "kind": "stay",
+                "name": "入住广武翠微酒店（雪场内滑进滑出，连住 2 晚）",
+                "address": "山西省朔州市山阴县广武镇新广武村东国际滑雪场内",
+                "lat": 39.2355,
+                "lng": 112.809,
+                "reservation": "required",
+                "reservationNote": "紧邻雪具大厅与缆车站，推窗见雪道；旺季周末房态偏紧建议提前 1–2 周锁定含雪票套餐。",
+                "bookingUrl": "https://hotels.ctrip.com/hotels/112811822.html",
+                "cost": {
+                  "amount": 480,
+                  "note": "标间/Loft 每晚约 ¥450–520/间，2 晚平摊每人约 ¥480。"
+                },
+                "why": "真正意义上的雪场内滑进滑出酒店，午间滑累回房歇脚、晚上刷完夜场 3 分钟躺回暖气房。",
+                "note": "距广武明长城仅 6 公里、雁门关 8 公里，吃住滑游一步到位。"
+              },
+              {
+                "id": "gw-d1-ski",
+                "time": "12:30–21:00",
+                "kind": "sight",
+                "name": "广武国际滑雪场午夜连滑：16 条竞赛道 + 山西唯一 2km 望月高级道夜滑",
+                "address": "山西广武国际滑雪场（山阴县广武镇天圪佬村南山）",
+                "lat": 39.2347,
+                "lng": 112.8099,
+                "reservation": "recommended",
+                "reservationNote": "提前在携程/官方小程序买「午夜连滑全域票」，性价比极高。",
+                "bookingUrl": "",
+                "cost": {
+                  "amount": 168,
+                  "note": "午夜连滑全域雪道含雪具约 ¥168（自带板约 ¥138），白菜价！"
+                },
+                "why": "北纬 39° 干爽粉雪 + 310 米天然落差 + 山西首条 8 人高速脱挂吊厢，夜场开足灯光冲 2 公里望月高级道，抬头就是暗夜里的明长城轮廓。",
+                "photo": photo("ski-night-piste"),
+                "note": "下午先坐 8 人高速吊厢热身中级道，傍晚压完雪立刻抢头波夜场望月道，面条雪配边塞星空极度上头。"
+              }
+            ]
+          },
+          {
+            "id": "gw-d2",
+            "date": "2027-01-16",
+            "city": "广武 · 雁门关",
+            "title": "周六顶门暴刷 310m 粉雪，下午 10m 直冲广武明长城月亮门看边塞雪落日",
+            "items": [
+              {
+                "id": "gw-d2-ski",
+                "time": "08:30–14:30",
+                "kind": "sight",
+                "name": "广武国际滑雪场周六顶门全山畅滑（挑战最大 28° 陡坡与 60m 宽道）",
+                "address": "山西广武国际滑雪场",
+                "lat": 39.2347,
+                "lng": 112.8099,
+                "reservation": "recommended",
+                "reservationNote": "买日场全区域不限时票，早上八点半顶门人最少。",
+                "bookingUrl": "",
+                "cost": {
+                  "amount": 258,
+                  "note": "全区域日场不限时含雪具约 ¥258（自带板约 ¥218）。"
+                },
+                "why": "雪道宽达 60 米、单趟滑行顺畅且客流远少于崇礼，无论练刻滑还是放速度都非常痛快。",
+                "note": "中午在山顶 600㎡ 观景咖啡厅喝杯热美式远眺雄关与雪岭，下午两点半收板回房换登山靴。"
+              },
+              {
+                "id": "gw-d2-wall",
+                "time": "15:30–17:30",
+                "kind": "sight",
+                "name": "广武明长城「月亮门」冬日日落轻徒步（距雪场 6km，免费）",
+                "address": "山西省朔州市山阴县广武明长城（长城一号旅游公路）",
+                "lat": 39.2085,
+                "lng": 112.7712,
+                "reservation": "none",
+                "reservationNote": "原生态野长城免费开放，从雪场打车/拼车 10 分钟抵山脚停车场，穿防滑徒步鞋登坡约 25 分钟。",
+                "bookingUrl": "",
+                "cost": {
+                  "amount": 0,
+                  "note": "广武明长城与旧广武古城均免费开放。"
+                },
+                "why": "国内独一份「上午滑雪、下午登未商业化明长城」组合——落日余晖穿透千年残拱「月亮门」，脚下是蜿蜒群山的边塞雪岭。",
+                "photo": photo("ski-sx-guangwu"),
+                "note": "塞外冬日山脊风大，把滑雪羽绒内胆和防风壳直接穿上山；落日前 40 分钟光线最苍凉震撼。"
+              },
+              {
+                "id": "gw-d2-food",
+                "time": "18:30",
+                "kind": "food",
+                "name": "朔州右玉羊肉铜锅涮肉 + 莜面栲栳栳 & 现炸黄米油糕",
+                "address": "山阴广武镇 / 朔州老城特色晋北菜馆",
+                "lat": 39.218,
+                "lng": 112.779,
+                "reservation": "none",
+                "reservationNote": "雪场内餐厅或打车 10 分钟至广武镇老店现点现炖。",
+                "bookingUrl": "",
+                "cost": {
+                  "amount": 95,
+                  "note": "右玉鲜切羊肉+羊杂+莜面栲栳栳+炸油糕人均 ¥95 吃到扶墙。"
+                },
+                "why": "晋北边塞零膻味的右玉羊肉配热气腾腾的羊肉臊子莜面，滑完一天雪来一锅瞬间回血。",
+                "note": "记得尝一口外酥里糯的豆沙黄米炸油糕，当地人冬天最爱的碳水快乐。"
+              }
+            ]
+          },
+          {
+            "id": "gw-d3",
+            "date": "2027-01-17",
+            "city": "应县 · 大同 / 朔州",
+            "title": "周日打卡世界奇观「应县木塔」（或二刷广武晨滑 + 雁门关），直飞返沪",
+            "altTitle": "纯雪友加滑备选：不绕路木塔，周日上午再滑 3h 广武或登 8km 外雁门关，午后大同/朔州返沪",
+            "items": [
+              {
+                "id": "gw-d3-pagoda",
+                "time": "08:30–11:30",
+                "kind": "sight",
+                "name": "应县木塔（佛宫寺释迦塔，世界现存最高纯木构辽代古塔）",
+                "address": "山西省朔州市应县应元街1号",
+                "lat": 39.5648,
+                "lng": 113.1816,
+                "reservation": "recommended",
+                "reservationNote": "从广武包车或乘雪场景区接驳车约 1 小时直达，旺季在「游山西」小程序提前购票。",
+                "bookingUrl": "",
+                "cost": {
+                  "amount": 50,
+                  "note": "应县木塔成人门票 ¥50（冬季 08:00–17:00 开放）。"
+                },
+                "why": "屹立近千年的全木榫卯无钉奇观，与意大利比萨斜塔齐名；顺路往北开 1 小时刚好衔接大同云冈机场晚班直飞回沪。",
+                "photo": photo("ski-sx-pagoda"),
+                "note": "木塔旁来一碗地道应县凉粉或热腾腾的刀削面配卤蛋，文化与滑雪一次拉满。"
+              },
+              {
+                "id": "gw-d3-morning",
+                "alt": true,
+                "time": "08:30–12:00",
+                "kind": "sight",
+                "name": "广武雪场周日 3 小时收官晨滑（或顺游 8km 外「中华第一关」雁门关）",
+                "address": "山西广武国际滑雪场 / 雁门关景区",
+                "lat": 39.1935,
+                "lng": 112.8703,
+                "reservation": "none",
+                "reservationNote": "广武 3 小时全区域票约 ¥198；雁门关距雪场仅 10 分钟车程。",
+                "bookingUrl": "",
+                "cost": {
+                  "amount": 198,
+                  "note": "3 小时全区域含雪具约 ¥198。"
+                },
+                "why": "腿力还够就趁周日早晨再冲几趟望月道；若腿酸就 10 分钟溜达到雁门关感受「一夫当关」的边塞雪景。",
+                "note": "十二点准时退房取行李，完全不赶路。"
+              },
+              {
+                "id": "gw-d3-return",
+                "time": "14:00–21:55",
+                "kind": "transport",
+                "name": "大同云冈直飞上海浦东 MU6544（19:35–21:55，或周日 11:10 朔州直飞 HO2172）",
+                "address": "大同云冈国际机场 DAT / 朔州滋润机场 SZH",
+                "lat": 40.0603,
+                "lng": 113.4819,
+                "reservation": "required",
+                "reservationNote": "两套完美返程：① 买「去朔州 HO2171 + 回大同 MU6544」开口机票，周日玩完木塔在大同吃顿刀削面+逛大同古城再飞上海；② 买朔州往返 HO2171/HO2172，周日 10:00 坐免费车 15m 到机场、13:40 就已回到上海！",
+                "bookingUrl": "https://flights.ctrip.com/online/list/oneway-dat-sha",
+                "cost": {
+                  "amount": 0,
+                  "note": "已计入往返机票。"
+                },
+                "note": "强烈安利「去朔州、回大同」开口票：三天两晚只请一天假，既用 3.5 小时最快落地滑了国家级雪场，又顺路打包广武明长城、应县木塔和大同美食！"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "shenyang",
         "label": "沈阳",
         "photo": photo("ski-night-piste"),
@@ -2320,7 +2635,7 @@ window.SEED_TRIPS = [
         ],
         "pickBullets": [
           {
-            "badge": "全国 #16 · 辽宁#1",
+            "badge": "全国 #17 · 辽宁#1",
             "name": "东北亚国际滑雪场",
             "why": "14 道凯斯鲍尔压雪 · 沈阳最高峰口碑第一"
           },
@@ -2338,8 +2653,8 @@ window.SEED_TRIPS = [
         "resorts": [
           {
             "name": "沈阳东北亚国际滑雪场",
-            "rank": 16,
-            "rankBadge": "全国 #16 · 辽宁省排名#1",
+            "rank": 17,
+            "rankBadge": "全国 #17 · 辽宁省排名#1",
             "dropM": 220,
             "trails": 14,
             "hours": 3.8,
@@ -2358,7 +2673,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "沈阳白清寨滑雪场",
-            "rank": 21,
+            "rank": 22,
             "rankBadge": "上海出发最快 3.2h · 体院基地",
             "dropM": 140,
             "trails": 8,
@@ -2378,7 +2693,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "沈阳怪坡国际滑雪场",
-            "rank": 32,
+            "rank": 34,
             "rankBadge": "沈北宽道热门夜场",
             "dropM": 125,
             "trails": 9,
@@ -2398,7 +2713,7 @@ window.SEED_TRIPS = [
           },
           {
             "name": "沈阳棋盘山冰雪大世界",
-            "rank": 33,
+            "rank": 36,
             "rankBadge": "冰雪嘉年华综合场",
             "dropM": 110,
             "trails": 7,
